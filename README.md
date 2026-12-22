@@ -1,4 +1,4 @@
-[README (1).md](https://github.com/user-attachments/files/36714759/README.1.md)
+
 # handling-it-alone-mental-health-dashboard
 Power BI report on US mental health treatment gaps (NSDUH 2025) and what is known in Nigeria.
 # Handling It Alone: Mental Health Care Access in America
