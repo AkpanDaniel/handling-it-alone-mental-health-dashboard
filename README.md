@@ -93,4 +93,7 @@ Calm, low-contrast colours (soft lavender-grey page, indigo for the main series,
 
 ## Author
 
-Daniel · [LinkedIn](#) · [Medium article](#)
+Daniel · <p align="center">
+  <a href="https://www.linkedin.com/in/akpan-daniel-b09a1b1a1/">LinkedIn</a> ·
+  <a href="#">Medium article</a>
+</p> · [Medium article](#)
