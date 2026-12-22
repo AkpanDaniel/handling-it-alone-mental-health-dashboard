@@ -1,6 +1,4 @@
 
-# handling-it-alone-mental-health-dashboard
-Power BI report on US mental health treatment gaps (NSDUH 2025) and what is known in Nigeria.
 # Handling It Alone: Mental Health Care Access in America
 
 An interactive Power BI report on who has a mental illness in the US, who gets treatment, and why many people don't. It uses the 2025 National Survey on Drug Use and Health (NSDUH) and adds a short page on what is, and is not, known about mental health care in Nigeria.
