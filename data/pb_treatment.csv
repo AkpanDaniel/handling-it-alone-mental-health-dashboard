@@ -1,0 +1,95 @@
+illness_level,topic,group,category,pct_treated,margin
+Any mental illness,Who they are,Overall,All adults,50.9,1.6
+Serious mental illness,Who they are,Overall,All adults,67.7,2.3
+Any mental illness,Who they are,Age Group,18-25,49.7,2.5
+Serious mental illness,Who they are,Age Group,18-25,63.0,3.7
+Any mental illness,Who they are,Age Group,26 or Older,51.1,2.0
+Serious mental illness,Who they are,Age Group,26 or Older,69.2,2.7
+Any mental illness,Who they are,Age Group,26-49,52.8,2.1
+Serious mental illness,Who they are,Age Group,26-49,68.5,3.0
+Any mental illness,Who they are,Age Group,50 or Older,48.1,3.9
+Serious mental illness,Who they are,Age Group,50 or Older,71.2,6.5
+Any mental illness,Who they are,Sex,Male,43.0,2.7
+Serious mental illness,Who they are,Sex,Male,61.4,4.2
+Any mental illness,Who they are,Sex,Female,56.3,2.1
+Serious mental illness,Who they are,Sex,Female,71.8,2.8
+Any mental illness,Who they are,Hispanic Origin And Race,Not Hispanic or Latino,52.7,1.8
+Serious mental illness,Who they are,Hispanic Origin And Race,Not Hispanic or Latino,69.3,2.5
+Any mental illness,Who they are,Aian,Asian,33.2,7.0
+Any mental illness,Who they are,Aian,Black or African American,40.5,4.9
+Serious mental illness,Who they are,Aian,Black or African American,58.8,7.2
+Any mental illness,Who they are,Nhpi,White,56.7,2.0
+Serious mental illness,Who they are,Nhpi,White,72.2,2.7
+Any mental illness,Who they are,Nhpi,Two or More Races,51.3,7.9
+Serious mental illness,Who they are,Nhpi,Two or More Races,72.1,9.6
+Any mental illness,Who they are,Nhpi,Hispanic or Latino,42.5,3.9
+Serious mental illness,Who they are,Nhpi,Hispanic or Latino,60.1,6.2
+Any mental illness,Who they are,Education Level,< High School,36.1,5.1
+Serious mental illness,Who they are,Education Level,< High School,59.0,9.0
+Any mental illness,Who they are,Education Level,High School Graduate,44.0,3.4
+Serious mental illness,Who they are,Education Level,High School Graduate,59.9,4.9
+Any mental illness,Who they are,Education Level,Some College/Associate’s Degree,53.1,2.8
+Serious mental illness,Who they are,Education Level,Some College/Associate’s Degree,68.1,4.0
+Any mental illness,Who they are,Education Level,College Graduate,58.1,2.8
+Serious mental illness,Who they are,Education Level,College Graduate,75.9,4.3
+Any mental illness,Who they are,Employment Status,Full-Time,50.9,2.4
+Serious mental illness,Who they are,Employment Status,Full-Time,67.3,3.5
+Any mental illness,Who they are,Employment Status,Part-Time,57.1,3.5
+Serious mental illness,Who they are,Employment Status,Part-Time,71.8,4.8
+Any mental illness,Who they are,Employment Status,Unemployed,42.6,4.8
+Serious mental illness,Who they are,Employment Status,Unemployed,53.1,7.2
+Any mental illness,Who they are,Employment Status,Other,49.9,3.4
+Serious mental illness,Who they are,Employment Status,Other,70.2,4.5
+Any mental illness,Where they live and coverage,Overall,All adults,50.9,1.6
+Serious mental illness,Where they live and coverage,Overall,All adults,67.7,2.3
+Any mental illness,Where they live and coverage,Geographic Division,Northeast,53.3,4.5
+Serious mental illness,Where they live and coverage,Geographic Division,Northeast,69.0,7.1
+Any mental illness,Where they live and coverage,Geographic Division,New England,57.5,9.0
+Serious mental illness,Where they live and coverage,Geographic Division,New England,68.4,11.3
+Any mental illness,Where they live and coverage,Geographic Division,Middle Atlantic,51.7,5.1
+Serious mental illness,Where they live and coverage,Geographic Division,Middle Atlantic,69.3,8.9
+Any mental illness,Where they live and coverage,Geographic Division,Midwest,57.5,3.0
+Serious mental illness,Where they live and coverage,Geographic Division,Midwest,71.6,4.3
+Any mental illness,Where they live and coverage,Geographic Division,East North Central,58.1,3.9
+Serious mental illness,Where they live and coverage,Geographic Division,East North Central,73.4,4.8
+Any mental illness,Where they live and coverage,Geographic Division,West North Central,56.2,5.1
+Serious mental illness,Where they live and coverage,Geographic Division,West North Central,68.1,8.2
+Any mental illness,Where they live and coverage,Geographic Division,South,46.1,2.6
+Serious mental illness,Where they live and coverage,Geographic Division,South,65.7,3.8
+Any mental illness,Where they live and coverage,Geographic Division,South Atlantic,47.6,3.6
+Serious mental illness,Where they live and coverage,Geographic Division,South Atlantic,69.8,5.0
+Any mental illness,Where they live and coverage,Geographic Division,East South Central,52.4,7.0
+Serious mental illness,Where they live and coverage,Geographic Division,East South Central,71.9,7.6
+Any mental illness,Where they live and coverage,Geographic Division,West South Central,40.1,4.8
+Serious mental illness,Where they live and coverage,Geographic Division,West South Central,55.9,7.6
+Any mental illness,Where they live and coverage,Geographic Division,West,50.5,3.6
+Serious mental illness,Where they live and coverage,Geographic Division,West,66.2,4.4
+Any mental illness,Where they live and coverage,Geographic Division,Mountain,49.8,5.0
+Serious mental illness,Where they live and coverage,Geographic Division,Mountain,69.9,6.6
+Any mental illness,Where they live and coverage,Geographic Division,Pacific,50.9,4.8
+Serious mental illness,Where they live and coverage,Geographic Division,Pacific,64.2,5.9
+Any mental illness,Where they live and coverage,County Type,Large Metro,49.4,2.3
+Serious mental illness,Where they live and coverage,County Type,Large Metro,68.3,3.4
+Any mental illness,Where they live and coverage,County Type,Small Metro,52.8,2.7
+Serious mental illness,Where they live and coverage,County Type,Small Metro,67.8,3.8
+Any mental illness,Where they live and coverage,County Type,Nonmetro,52.3,4.6
+Serious mental illness,Where they live and coverage,County Type,Nonmetro,65.1,5.9
+Any mental illness,Where they live and coverage,County Type,Urbanized,58.1,7.5
+Serious mental illness,Where they live and coverage,County Type,Urbanized,71.7,7.1
+Any mental illness,Where they live and coverage,County Type,Less Urbanized,48.2,6.3
+Serious mental illness,Where they live and coverage,County Type,Less Urbanized,56.6,10.1
+Any mental illness,Where they live and coverage,County Type,Completely Rural,48.7,9.8
+Any mental illness,Where they live and coverage,Poverty Level3,Less Than 100%,48.8,3.5
+Serious mental illness,Where they live and coverage,Poverty Level3,Less Than 100%,63.3,4.9
+Any mental illness,Where they live and coverage,Poverty Level3,100-199%,46.7,3.4
+Serious mental illness,Where they live and coverage,Poverty Level3,100-199%,61.8,5.3
+Any mental illness,Where they live and coverage,Poverty Level3,200% or More,53.3,2.1
+Serious mental illness,Where they live and coverage,Poverty Level3,200% or More,72.5,3.0
+Any mental illness,Where they live and coverage,Health Insurance4,Private,54.2,2.2
+Serious mental illness,Where they live and coverage,Health Insurance4,Private,73.6,3.0
+Any mental illness,Where they live and coverage,Health Insurance4,Medicaid/CHIP,53.6,3.2
+Serious mental illness,Where they live and coverage,Health Insurance4,Medicaid/CHIP,66.4,4.8
+Any mental illness,Where they live and coverage,Health Insurance4,Other,49.4,4.1
+Serious mental illness,Where they live and coverage,Health Insurance4,Other,72.4,5.8
+Any mental illness,Where they live and coverage,Health Insurance4,No Coverage,30.6,4.0
+Serious mental illness,Where they live and coverage,Health Insurance4,No Coverage,41.6,6.5

@@ -1,0 +1,20 @@
+group,category,pct_any_mental_illness,margin
+Overall,All adults,20.6,0.6
+Sex,Male,17.5,0.9
+Sex,Female,23.5,0.9
+Hispanic Origin And Race,Not Hispanic or Latino,20.8,0.7
+Aian,AIAN,22.8,6.0
+Aian,Asian,16.0,2.3
+Aian,Black or African American,17.2,1.7
+Nhpi,NHPI,15.2,8.4
+Nhpi,White,21.5,0.8
+Nhpi,Two or More Races,31.6,3.9
+Nhpi,Hispanic or Latino,20.0,1.5
+Education Level,< High School,19.4,1.9
+Education Level,High School Graduate,19.9,1.3
+Education Level,Some College/Associate’s Degree,23.5,1.2
+Education Level,College Graduate,19.0,1.0
+Employment Status,Full-Time,19.9,0.9
+Employment Status,Part-Time,24.7,1.7
+Employment Status,Unemployed,33.2,2.8
+Employment Status,Other,18.3,1.1
